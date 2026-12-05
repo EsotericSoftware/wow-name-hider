@@ -37,3 +37,4 @@ It's not possible for this add-on to only show group, friend, and guild names. T
 - **Manually:** download the zip from the latest GitHub release and extract it into `_forever_\Interface\AddOns`.
 
 _This add-on was inspired by Forever Name Disable, but that one mangles your settings, always showing your name._
+ 
